@@ -1,0 +1,1 @@
+Dito yung sa VIP and Visitor na hindi ko maintindihan

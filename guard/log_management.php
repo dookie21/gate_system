@@ -1,0 +1,1 @@
+Dito yung QR ng guard
